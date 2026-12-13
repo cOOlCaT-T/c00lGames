@@ -103,14 +103,16 @@
     .container { max-width: 1100px; margin: 0 auto; padding: 20px 0; position: relative; z-index: 1; }
     
     .navbar {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 12px 16px; margin-bottom: 20px;
-      background: rgba(19, 26, 46, 0.6);
-      backdrop-filter: blur(10px);
-      border-radius: 20px;
-      border: 1px solid rgba(79, 195, 255, 0.15);
-      transition: border-color 0.4s ease;
-    }
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 16px; margin-bottom: 20px;
+  background: rgba(19, 26, 46, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(79, 195, 255, 0.15);
+  transition: border-color 0.4s ease;
+  flex-wrap: wrap; /* разрешаем перенос */
+  gap: 10px;
+}
     body[data-theme="seabattle"] .navbar { border-color: rgba(79, 195, 255, 0.4); }
     body[data-theme="tetris"] .navbar { border-color: rgba(180, 123, 255, 0.4); }
     
@@ -124,12 +126,18 @@
     }
     .logo-text { font-size: 1.4rem; font-weight: 800; color: #f2e9d0; letter-spacing: 1px; }
     .logo-text .zero { color: var(--brand-cyan); text-shadow: 0 0 20px rgba(0, 229, 255, 0.6); }
-    .nav-links { display: flex; gap: 6px; }
-    .nav-link {
-      padding: 8px 16px; background: transparent; border: none;
-      border-radius: 14px; color: #8f9fc9; text-decoration: none;
-      font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
-    }
+   .nav-links {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap; /* ссылки тоже переносятся */
+  justify-content: center;
+}
+.nav-link {
+  padding: 8px 12px; background: transparent; border: none;
+  border-radius: 14px; color: #8f9fc9; text-decoration: none;
+  font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
+  white-space: nowrap; /* текст не переносится внутри кнопки */
+}
     .nav-link:hover { background: var(--accent-soft); color: var(--accent); }
     
     .hero { text-align: center; padding: 50px 20px 60px; }
@@ -638,6 +646,28 @@
       .review-card { padding: 12px; gap: 10px; }
       .review-avatar { width: 36px; height: 36px; font-size: 1rem; }
       .floating-emoji { font-size: 1.8rem; }
+    .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 10px;
+    gap: 12px;
+  }
+  .logo {
+    justify-content: center;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 4px;
+  }
+  .nav-link {
+    font-size: 0.72rem;
+    padding: 6px 8px;
+  }
+  .nav-link.nav-max {
+    padding: 6px 12px;
+    font-size: 0.72rem;
+  }
     }
   </style>
 </head>
