@@ -579,6 +579,36 @@
   padding: 8px 14px; font-size: 0.8rem; font-weight: 600;
   cursor: pointer; box-shadow: 0 3px 0 #0f1525;
 }
+
+.btn-disclaimer {
+  background: linear-gradient(135deg, #4a5a7a, #2a3a5e);
+  color: #dfeaff;
+  box-shadow: 0 6px 0 #1a2540;
+  font-size: 0.9rem;
+}
+.btn-disclaimer:active { box-shadow: 0 2px 0 #1a2540; transform: translateY(4px) scale(0.98); }
+
+.nav-link[href="disclaimer.html"] {
+  color: #ffb84a;
+  font-weight: 700;
+}
+.nav-link[href="disclaimer.html"]:hover {
+  background: rgba(255,184,74,0.15);
+  color: #ffd700;
+}
+
+.nav-link.nav-max {
+  background: linear-gradient(135deg, #4fc3ff, #b47bff);
+  color: #fff;
+  font-weight: 700;
+  padding: 8px 16px;
+  box-shadow: 0 3px 0 rgba(0,0,0,0.3);
+}
+.nav-link.nav-max:hover {
+  background: linear-gradient(135deg, #b47bff, #4fc3ff);
+  color: #fff;
+  transform: translateY(-1px);
+}
     
     @media (max-width: 600px) {
       body { padding: 10px; }
@@ -641,6 +671,8 @@
       <a href="#reviews" class="nav-link">Отзывы</a>
       <button class="nav-link" id="moderationNavBtn" onclick="openModerationModal()" style="display:none;">🛡 Модерация</button>
       <a href="#about" class="nav-link">О нас</a>
+      <a href="disclaimer.html" class="nav-link">📄 Соглашение</a>
+      <a href="https://max.ru/join/VhtKF3QWbun5Gdtq8Ad32XU701S4skH13N35fqlDb1M" target="_blank" rel="noopener" class="nav-link nav-max">📢 MAX-канал</a>
     </div>
   </nav>
 
@@ -753,6 +785,9 @@
            alt="c00lGames" class="logo-img" />
       <div class="logo-text">c<span class="zero">00</span>lGames</div>
     </div>
+    <p style="margin-bottom: 12px;">
+  <a href="https://max.ru/join/VhtKF3QWbun5Gdtq8Ad32XU701S4skH13N35fqlDb1M" target="_blank" rel="noopener" style="color:#4fc3ff; text-decoration:none; font-weight:700;">📢 Подписаться на MAX-канал</a>
+</p>
     <p>© 2025 c00lGames · Сделано с <span class="heart">💙</span> и кодом</p>
     <p style="margin-top: 8px; font-size: 0.72rem; opacity: 0.7;">Все игры работают офлайн · Устанавливаются как приложения</p>
   </footer>
